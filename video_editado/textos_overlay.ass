@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Inter ExtraBold,96,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,7,4,5,60,60,0,1
+Style: HookY,Inter ExtraBold,104,&H0000E1FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,7,4,5,60,60,0,1
+Style: Pill,Inter ExtraBold,40,&H00FFFFFF,&H000000FF,&H002A1FC8,&H002A1FC8,1,0,0,0,100,100,2,0,3,14,0,8,60,60,150,1
+Style: Mid,Inter ExtraBold,70,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,6,3,2,70,70,560,1
+Style: Box,Inter ExtraBold,62,&H00111111,&H000000FF,&H0000E1FF,&H0000E1FF,1,0,0,0,100,100,0,0,3,18,0,2,70,70,560,1
+Style: CTA,Inter ExtraBold,74,&H00FFFFFF,&H000000FF,&H002A1FC8,&H002A1FC8,1,0,0,0,100,100,0,0,3,20,0,5,70,70,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+; ---- GANCHO (0 - 2.6s) ----
+Dialogue: 2,0:00:00.00,0:00:02.60,Hook,,0,0,0,,{\pos(540,820)\fscx130\fscy130\t(0,180,\fscx100\fscy100)\fad(0,150)}NADIE TE CUENTA
+Dialogue: 2,0:00:00.25,0:00:02.60,HookY,,0,0,0,,{\pos(540,950)\fscx140\fscy140\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,200,\fscx100\fscy100)\frz-3\fad(0,150)}ESTO DE LA NAVIDAD
+Dialogue: 2,0:00:00.55,0:00:02.60,Hook,,0,0,0,,{\pos(540,1080)\fs58\alpha&HFF&\t(0,1,\alpha&H00&)\fad(0,150)}(míralo hasta el final)
+; ---- Etiqueta de contexto fija ----
+Dialogue: 1,0:00:00.00,0:00:20.60,Pill,,0,0,0,,{\fad(200,0)} STORYTIME NAVIDEÑO · PARTE 1 
+; ---- Retencion / curiosidad ----
+Dialogue: 2,0:00:03.00,0:00:05.80,Box,,0,0,0,,{\fscx60\fscy60\t(0,160,\fscx100\fscy100)\fad(0,150)} Y AQUÍ VIENE LO PEOR... 
+Dialogue: 2,0:00:08.20,0:00:11.40,Mid,,0,0,0,,{\fscx60\fscy60\t(0,160,\fscx100\fscy100)\fad(0,150)}¿A TI TAMBIÉN TE PASA?\N{\c&H00E1FF&}COMENTA SÍ o NO
+Dialogue: 2,0:00:13.20,0:00:16.20,Box,,0,0,0,,{\fscx60\fscy60\t(0,160,\fscx100\fscy100)\fad(0,150)} ESPERA EL FINAL 
+; ---- CTA ----
+Dialogue: 3,0:00:17.80,0:00:20.68,CTA,,0,0,0,,{\pos(540,900)\fscx50\fscy50\t(0,200,\fscx100\fscy100)} SÍGUEME PARA LA PARTE 2 
+Dialogue: 3,0:00:18.30,0:00:20.68,Box,,0,0,0,,{\pos(540,1060)\fscx50\fscy50\t(0,200,\fscx100\fscy100)} GUÁRDALO Y COMPÁRTELO 
